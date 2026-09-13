@@ -1,0 +1,59 @@
+// stack.ts — grouped exactly as the user listed. "role" lines are factual
+// (where each tool actually appears in the projects above), not aspirational.
+
+export interface StackGroup {
+  id: string;
+  label: string;
+  note: string;
+  tools: { name: string; role: string }[];
+}
+
+export const stackGroups: StackGroup[] = [
+  {
+    id: "frontend",
+    label: "Frontend",
+    note: "where the product lives",
+    tools: [
+      { name: "Next.js", role: "App router foundation of all three projects" },
+      { name: "React", role: "Component architecture across the board" },
+      { name: "TypeScript", role: "Strict types everywhere, no JS escape hatches" },
+      { name: "Tailwind CSS", role: "Design system + utility styling" },
+      { name: "Zustand", role: "State management in OpenStudy" },
+      { name: "Dexie", role: "IndexedDB wrapper — the offline layer" },
+    ],
+  },
+  {
+    id: "backend",
+    label: "Backend",
+    note: "services & APIs",
+    tools: [
+      { name: "Python", role: "Scripts, tooling, and services" },
+      { name: "Node.js", role: "JavaScript runtime for servers & tooling" },
+      { name: "Express", role: "HTTP servers and REST services" },
+      { name: "REST APIs", role: "Interface design for client–server apps" },
+    ],
+  },
+  {
+    id: "data",
+    label: "Database",
+    note: "persistence layers",
+    tools: [
+      { name: "Prisma", role: "Type-safe ORM for relational data" },
+      { name: "Supabase", role: "Postgres platform + auth" },
+      { name: "PostgreSQL", role: "Relational storage" },
+    ],
+  },
+  {
+    id: "tools",
+    label: "Infrastructure & Tools",
+    note: "build, ship, host",
+    tools: [
+      { name: "Git", role: "Version control discipline" },
+      { name: "GitHub", role: "Code hosting, actions, collaboration" },
+      { name: "Netlify", role: "Static & frontend hosting" },
+      { name: "Vercel", role: "Where all three live projects are deployed" },
+      { name: "Linux", role: "Daily driver + deployment environments" },
+      { name: "Windows", role: "Cross-platform development" },
+    ],
+  },
+];
