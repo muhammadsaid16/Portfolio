@@ -15,7 +15,7 @@ const jetbrains = JetBrains_Mono({
   display: "swap",
 });
 
-const SITE_URL = "https://hyro.dev"; // replaced at deploy time if custom domain exists
+const SITE_URL = "https://hyro-portfolio.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
