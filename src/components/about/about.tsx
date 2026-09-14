@@ -24,19 +24,6 @@ export function About() {
               meets polish.
             </h2>
           </Reveal>
-
-          {/* Portrait placeholder — intentional slot for a future photo */}
-          <Reveal delay={0.15}>
-            <div
-              aria-label="Portrait placeholder"
-              className="mt-10 aspect-[4/5] rounded-[var(--radius-frame)] border border-dashed border-[var(--color-line-strong)] bg-white/[0.015]"
-            >
-              <div className="flex h-full flex-col items-center justify-center gap-3 px-6 text-center">
-                <span className="font-display text-5xl italic text-white/10">H</span>
-                <span className="label !text-faint">Portrait — 4:5 slot</span>
-              </div>
-            </div>
-          </Reveal>
         </div>
 
         <div className="md:col-span-7 md:col-start-6 md:pt-24">
