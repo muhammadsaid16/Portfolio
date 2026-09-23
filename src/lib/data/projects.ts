@@ -18,16 +18,16 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    id: "openstudy",
+    id: "ruvren",
     index: "01",
-    name: "OpenStudy",
-    tagline: "Education & study platform",
+    name: "Ruvren",
+    tagline: "Knowledge OS — spaced repetition & study hub",
     description:
-      "A study platform built around subjects, decks and focus sessions. Runs fully offline on-device with IndexedDB, works as an installable PWA, and syncs nothing to a server.",
+      "A knowledge OS built around subjects, decks and focus sessions. Runs fully offline on-device with IndexedDB, works as an installable PWA, and syncs nothing to a server.",
     stack: ["Next.js", "TypeScript", "Dexie", "Zustand", "Tailwind CSS", "PWA"],
-    liveUrl: "https://openstudy-v1.vercel.app/",
-    repoUrl: "https://github.com/muhammadsaid16/OpenStudy",
-    screenshot: "/work/openstudy.webp",
+    liveUrl: "https://ruvren.vercel.app/",
+    repoUrl: "https://github.com/muhammadsaid16/Ruvren",
+    screenshot: "/work/ruvren.webp",
     status: "active-development",
   },
   {

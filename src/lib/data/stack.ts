@@ -18,7 +18,7 @@ export const stackGroups: StackGroup[] = [
       { name: "React", role: "Component architecture across the board" },
       { name: "TypeScript", role: "Strict types everywhere, no JS escape hatches" },
       { name: "Tailwind CSS", role: "Design system + utility styling" },
-      { name: "Zustand", role: "State management in OpenStudy" },
+      { name: "Zustand", role: "State management in Ruvren" },
       { name: "Dexie", role: "IndexedDB wrapper — the offline layer" },
     ],
   },

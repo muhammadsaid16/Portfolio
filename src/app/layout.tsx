@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: "%s — Hyro",
   },
   description:
-    "Hyro builds polished products, developer tools, and web applications. Current work: OpenStudy, Hymeria Toolkit, Qestak.",
+    "Hyro builds polished products, developer tools, and web applications. Current work: Ruvren, Hymeria Toolkit, Qestak.",
   keywords: [
     "Hyro",
     "frontend developer",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     siteName: "Hyro",
     title: "Hyro — Frontend-first full-stack developer",
     description:
-      "Polished products, developer tools, and web applications. Current work: OpenStudy, Hymeria Toolkit, Qestak.",
+      "Polished products, developer tools, and web applications. Current work: Ruvren, Hymeria Toolkit, Qestak.",
   },
   robots: { index: true, follow: true },
   icons: {
