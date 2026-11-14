@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: "%s — Hyro",
   },
   description:
-    "Hyro builds polished products, developer tools, and web applications. Current work: Ruvren, Hymeria Toolkit, Qestak.",
+    "Hyro builds polished products, developer tools, and web applications. Current work: Ruvren, Ledger, Qestak, Quran Cognitive OS.",
   keywords: [
     "Hyro",
     "frontend developer",
@@ -32,6 +32,7 @@ export const metadata: Metadata = {
     "Next.js",
     "React",
     "TypeScript",
+    "certificates",
   ],
   authors: [{ name: "Hyro", url: "https://github.com/muhammadsaid16" }],
   openGraph: {
@@ -39,7 +40,7 @@ export const metadata: Metadata = {
     siteName: "Hyro",
     title: "Hyro — Frontend-first full-stack developer",
     description:
-      "Polished products, developer tools, and web applications. Current work: Ruvren, Hymeria Toolkit, Qestak.",
+      "Polished products, developer tools, and web applications. Current work: Ruvren, Ledger, Qestak, Quran Cognitive OS.",
   },
   robots: { index: true, follow: true },
   icons: {

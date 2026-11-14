@@ -78,12 +78,21 @@ body {
 }
 
 /* ── tap targets: comfortable hit areas on touch ──
-   Width-based (not pointer-based) so it's deterministic on all phones. */
+   Width-based (not pointer-based) so it's deterministic on all phones.
+   .card-link marks anchors that are block-level surfaces (project frames,
+   contact cards): they keep their own display and only get a min-height. */
 @media (max-width: 768px) {
-  main a, nav a, footer a, main button {
+  main a:not(.card-link),
+  nav a,
+  footer a,
+  main button {
     min-height: 44px;
     display: inline-flex;
     align-items: center;
+  }
+  /* block surfaces keep their layout, only grow the hit area */
+  main a.card-link {
+    min-height: 44px;
   }
   /* keep inline text links from stretching layout */
   main a:where(.u-slide) {

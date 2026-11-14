@@ -3,11 +3,10 @@
 // Work — three real projects as editorial rows, alternating composition.
 // Each: browser-framed real screenshot, honest WIP status, verified links.
 
-import { useRef } from "react";
 import Image from "next/image";
 import { motion, useReducedMotion } from "motion/react";
 import { Reveal } from "@/components/ui/reveal";
-import { DUR, EASE, SPRING } from "@/lib/motion-tokens";
+import { SPRING } from "@/lib/motion-tokens";
 import { projects, type Project } from "@/lib/data/projects";
 import { cn } from "@/lib/utils";
 
@@ -70,8 +69,6 @@ function BrowserFrame({
 }
 
 function ProjectRow({ project, flip }: { project: Project; flip: boolean }) {
-  const reduce = useReducedMotion();
-
   return (
     <article
       className="grid items-center gap-8 md:grid-cols-12 md:gap-12"
@@ -91,7 +88,7 @@ function ProjectRow({ project, flip }: { project: Project; flip: boolean }) {
           target="_blank"
           rel="noreferrer"
           aria-label={`${project.name} — open live site`}
-          className="group relative block"
+          className="group card-link relative block"
         >
           <BrowserFrame
             src={project.screenshot}
@@ -190,7 +187,7 @@ export function WorkSection() {
                 id="work-heading"
                 className="font-display mt-4 text-display italic tracking-tight text-white"
               >
-                Three products,
+                Four products,
                 <br />
                 in flight.
               </h2>

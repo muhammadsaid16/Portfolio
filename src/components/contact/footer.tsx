@@ -1,10 +1,9 @@
 // Footer — minimal: mark, nav echoes, copyright. Nothing else.
 
-import Link from "next/link";
-
 const NAV = [
   { href: "#work", label: "Work" },
   { href: "#stack", label: "Stack" },
+  { href: "#credentials", label: "Credentials" },
   { href: "#about", label: "About" },
   { href: "#contact", label: "Contact" },
 ] as const;

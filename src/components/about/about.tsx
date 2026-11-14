@@ -62,6 +62,18 @@ export function About() {
                 <dd className="mt-2 text-sm text-text">Next.js · TypeScript · Tailwind</dd>
               </div>
               <div>
+                <dt className="label">Credentials</dt>
+                <dd className="mt-2 text-sm text-text">
+                  <a
+                    href="#credentials"
+                    className="u-slide inline-block text-white"
+                  >
+                    3 certificates · IBM SkillsBuild, University of Helsinki,
+                    Damanhour University
+                  </a>
+                </dd>
+              </div>
+              <div>
                 <dt className="label">Elsewhere</dt>
                 <dd className="mt-2 text-sm text-text">
                   <a

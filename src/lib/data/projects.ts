@@ -31,21 +31,34 @@ export const projects: Project[] = [
     status: "active-development",
   },
   {
-    id: "hymeria",
+    id: "ledger",
     index: "02",
-    name: "Hymeria Toolkit",
-    tagline: "Local-first productivity toolkit for developers",
+    name: "Ledger",
+    tagline: "Offline-first life console — routines, money & goals",
     description:
-      "A developer workspace combining financial tracking, notes, and a kanban board in one dashboard. Local-first by design; GitHub sync is optional.",
-    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
-    liveUrl: "https://hymeria-toolkit.vercel.app/",
+      "An offline-first life console: routines, money and goals, with a coach that reads the record. Built as a fast React + Vite app that keeps working without a network.",
+    stack: ["React", "Vite"],
+    liveUrl: "https://routinex-one.vercel.app/",
     // repo omitted until user provides it
-    screenshot: "/work/hymeria.webp",
+    screenshot: "/work/ledger.webp",
+    status: "active-development",
+  },
+  {
+    id: "quran-cognitive-os",
+    index: "03",
+    name: "Quran Cognitive OS",
+    tagline: "باب الإتقان — local-first Quran memorization & retention",
+    description:
+      "A privacy-first, offline-capable platform for Quran memorizers. Recitation is measured by on-device speech recognition (sherpa-onnx), reviews are scheduled with FSRS, and audio never leaves the device.",
+    stack: ["Next.js", "TypeScript", "sherpa-onnx", "FSRS", "Dexie", "PWA"],
+    liveUrl: "https://quran-project.newmosaeed.workers.dev/",
+    // repo omitted until user provides it
+    screenshot: "/work/quran.webp",
     status: "active-development",
   },
   {
     id: "qestak",
-    index: "03",
+    index: "04",
     name: "Qestak",
     tagline: "Installment & payment management",
     description:

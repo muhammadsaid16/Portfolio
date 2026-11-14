@@ -11,7 +11,6 @@ import { stackGroups } from "@/lib/data/stack";
 import { cn } from "@/lib/utils";
 
 function ToolRow({ name, role }: { name: string; role: string }) {
-  const reduce = useReducedMotion();
   const [hover, setHover] = useState(false);
 
   return (

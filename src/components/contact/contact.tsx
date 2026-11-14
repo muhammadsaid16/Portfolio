@@ -4,15 +4,11 @@
 // Terminal-adjacent mono styling. No form (nothing to fake).
 
 import { useState } from "react";
-import { motion, useReducedMotion } from "motion/react";
 import { Reveal } from "@/components/ui/reveal";
-import { MagneticButton } from "@/components/ui/magnetic-button";
-import { DUR, EASE } from "@/lib/motion-tokens";
 import { profile } from "@/lib/data/profile";
 
 function CopyButton({ value, label }: { value: string; label: string }) {
   const [copied, setCopied] = useState(false);
-  const reduce = useReducedMotion();
 
   const copy = async () => {
     try {
@@ -58,14 +54,14 @@ export function Contact() {
           <Reveal delay={0.1}>
             <a
               href={profile.phone.tel}
-              className="group flex h-full flex-col justify-between gap-8 rounded-[var(--radius-frame)] border border-[var(--color-line)] bg-surface p-8 transition-colors duration-300 hover:border-[var(--color-line-strong)]"
+              className="group card-link flex h-full flex-col justify-between gap-10 rounded-[var(--radius-frame)] border border-[var(--color-line)] bg-surface p-6 transition-colors duration-300 hover:border-[var(--color-line-strong)] md:gap-8 md:p-8"
             >
-              <div className="flex items-start justify-between">
+              <div className="flex items-center justify-between gap-4">
                 <span className="label">Phone</span>
                 <CopyButton value={profile.phone.raw} label="phone number" />
               </div>
               <div>
-                <p className="font-display text-2xl tracking-tight text-white md:text-3xl">
+                <p className="font-display text-[1.75rem] leading-tight tracking-tight text-white md:text-3xl">
                   {profile.phone.display}
                 </p>
                 <p className="mt-2 text-sm text-muted">Tap to call on mobile</p>
@@ -78,11 +74,11 @@ export function Contact() {
               href={profile.github.url}
               target="_blank"
               rel="noreferrer"
-              className="group flex h-full flex-col justify-between gap-8 rounded-[var(--radius-frame)] border border-[var(--color-line)] bg-surface p-8 transition-colors duration-300 hover:border-[var(--color-line-strong)]"
+              className="group card-link flex h-full flex-col justify-between gap-10 rounded-[var(--radius-frame)] border border-[var(--color-line)] bg-surface p-6 transition-colors duration-300 hover:border-[var(--color-line-strong)] md:gap-8 md:p-8"
             >
               <span className="label">GitHub</span>
               <div>
-                <p className="font-display text-2xl tracking-tight text-white md:text-3xl">
+                <p className="font-display text-[1.75rem] leading-tight tracking-tight text-white md:text-3xl">
                   muhammadsaid16
                 </p>
                 <p className="mt-2 text-sm text-muted">
