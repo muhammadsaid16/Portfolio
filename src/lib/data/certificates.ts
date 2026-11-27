@@ -4,7 +4,7 @@
 
 export interface Certificate {
   id: string;
-  index: string;           // 01 / 02 / 03
+  index: string;           // 01 – 07
   issuer: string;          // who issued it
   title: string;           // what it certifies
   detail: string;          // course part, credit, programme
@@ -37,8 +37,69 @@ export const certificates: Certificate[] = [
     verifyLabel: "Verify on MOOC.fi",
   },
   {
-    id: "ibm-skillsbuild",
+    id: "nasa-space-apps",
     index: "02",
+    issuer: "NASA Space Apps Challenge",
+    title: "Galactic Problem Solver",
+    detail: "2026 Global Hackathon · Participation",
+    issuedOn: "14–15 Nov 2026",
+    image: "/certificates/nasa-space-apps.webp",
+    imageAlt:
+      "The 2026 NASA Space Apps Challenge Galactic Problem Solver certificate presented to Mohamed, dated November 14–15, 2026.",
+    width: 1056,
+    height: 816,
+  },
+  {
+    id: "ibm-responsive-web",
+    index: "03",
+    issuer: "IBM SkillsBuild",
+    title: "Responsive Web Page Development",
+    detail: "Professional excellence badge",
+    issuedOn: "27 Nov 2026",
+    image: "/certificates/ibm-responsive-web.webp",
+    imageAlt:
+      "IBM SkillsBuild badge awarded for Responsive Web Page Development, issued November 27, 2026.",
+    width: 3301,
+    height: 2550,
+    verifyUrl:
+      "https://www.credly.com/badges/3d75edfc-652e-407d-b730-a48982fcb1f7",
+    verifyLabel: "Verify on Credly",
+  },
+  {
+    id: "ibm-back-end",
+    index: "04",
+    issuer: "IBM SkillsBuild",
+    title: "Back-End Development",
+    detail: "Professional excellence badge",
+    issuedOn: "25 Nov 2026",
+    image: "/certificates/ibm-back-end.webp",
+    imageAlt:
+      "IBM SkillsBuild badge awarded for Back-End Development, issued November 25, 2026.",
+    width: 2000,
+    height: 1545,
+    verifyUrl:
+      "https://www.credly.com/badges/3441132f-bc87-4910-8211-c260d751f75e",
+    verifyLabel: "Verify on Credly",
+  },
+  {
+    id: "ibm-front-end",
+    index: "05",
+    issuer: "IBM SkillsBuild",
+    title: "Front-End Web Development",
+    detail: "Professional excellence badge",
+    issuedOn: "24 Nov 2026",
+    image: "/certificates/ibm-front-end.webp",
+    imageAlt:
+      "IBM SkillsBuild badge awarded for Front-End Web Development, issued November 24, 2026.",
+    width: 2000,
+    height: 1545,
+    verifyUrl:
+      "https://www.credly.com/badges/fba6f823-c3a3-416e-8454-61bfb205a701",
+    verifyLabel: "Verify on Credly",
+  },
+  {
+    id: "ibm-skillsbuild",
+    index: "06",
     issuer: "IBM SkillsBuild",
     title: "Web Development Fundamentals",
     detail: "Professional excellence badge",
@@ -56,7 +117,7 @@ export const certificates: Certificate[] = [
   },
   {
     id: "damanhour-python",
-    index: "03",
+    index: "07",
     issuer: "Damanhour University",
     title: "Programming Fundamentals Using Python",
     detail: "Course certificate · Python",

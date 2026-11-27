@@ -9,6 +9,7 @@ import { ScrambleText } from "@/components/ui/scramble-text";
 import { MagneticButton } from "@/components/ui/magnetic-button";
 import { DUR, EASE, STAGGER } from "@/lib/motion-tokens";
 import { profile } from "@/lib/data/profile";
+import { certificates } from "@/lib/data/certificates";
 
 export function Hero() {
   const ref = useRef<HTMLElement | null>(null);
@@ -129,7 +130,7 @@ export function Hero() {
           <span aria-hidden="true" className="h-px flex-1 bg-[var(--color-line)]" />
           <span>NEXT.JS / REACT / TS</span>
           <span aria-hidden="true" className="h-px w-4 bg-[var(--color-line)]" />
-          <span>3 CERTIFICATES</span>
+          <span>{certificates.length} CERTIFICATES</span>
         </motion.div>
       </div>
     </section>

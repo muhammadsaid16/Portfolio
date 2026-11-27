@@ -3,6 +3,7 @@
 
 import { Reveal } from "@/components/ui/reveal";
 import { profile } from "@/lib/data/profile";
+import { certificates } from "@/lib/data/certificates";
 
 export function About() {
   return (
@@ -68,8 +69,8 @@ export function About() {
                     href="#credentials"
                     className="u-slide inline-block text-white"
                   >
-                    3 certificates · IBM SkillsBuild, University of Helsinki,
-                    Damanhour University
+                    {certificates.length} certificates · University of Helsinki, NASA Space Apps,
+                    IBM SkillsBuild, Damanhour University
                   </a>
                 </dd>
               </div>

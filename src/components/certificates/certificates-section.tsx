@@ -1,9 +1,9 @@
 "use client";
 
-// Credentials — the three certificates as an asymmetric bento.
-// One large sheet carries the lead credential; two smaller sheets stack beside
-// it. The paper is the only source of colour on the page, so it stays the
-// brightest thing in the section.
+// Credentials — asymmetric bento: one large lead sheet beside two stacked
+// sheets, with additional credentials in a balanced row below. The paper is
+// the only source of colour on the page, so it stays the brightest thing in
+// the section.
 
 import { useState } from "react";
 import Image from "next/image";
@@ -174,14 +174,15 @@ export function CredentialsSection() {
               </h2>
             </div>
             <p className="max-w-sm text-sm leading-relaxed text-muted">
-              Three credentials from universities and industry programmes —
-              each one opens its issuer&apos;s own verification page.
+              Seven credentials from universities, NASA Space Apps, and IBM
+              SkillsBuild — open any sheet full size or follow its verification
+              link.
             </p>
           </div>
         </Reveal>
 
-        <div className="mt-16 grid gap-6 md:mt-24 md:grid-cols-2 lg:grid-cols-3 lg:grid-rows-2">
-          <Reveal className="md:col-span-2 lg:row-span-2">
+        <div className="mt-16 grid gap-6 md:mt-24 md:grid-cols-2 lg:grid-cols-6">
+          <Reveal className="md:col-span-2 lg:col-span-4 lg:row-span-2">
             <motion.article
               whileHover={reduce ? undefined : { y: -4 }}
               transition={SPRING.gentle}
@@ -201,7 +202,11 @@ export function CredentialsSection() {
           </Reveal>
 
           {rest.map((certificate, i) => (
-            <Reveal key={certificate.id} delay={0.07 * (i + 1)}>
+            <Reveal
+              key={certificate.id}
+              delay={0.07 * (i + 1)}
+              className={i < 2 ? "lg:col-span-2" : "lg:col-span-3"}
+            >
               <motion.article
                 whileHover={reduce ? undefined : { y: -4 }}
                 transition={SPRING.gentle}

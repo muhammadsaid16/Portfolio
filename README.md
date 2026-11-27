@@ -17,11 +17,14 @@ verified credentials, and a way to get in touch.
   verified live/source links.
 - **Stack** — the tools actually used across those projects, grouped Frontend /
   Backend / Database / Infrastructure & Tools.
-- **Credentials** — three real certificates (University of Helsinki — Full Stack
-  Open, IBM SkillsBuild — Web Development Fundamentals, Damanhour University —
-  Programming Fundamentals Using Python). Shown as an asymmetric bento — one large
-  certificate sheet beside two smaller ones — and each opens full size in an
-  accessible reading view that links to its issuer's own verification page.
+- **Credentials** — seven real certificates (University of Helsinki — Full
+  Stack Open, NASA Space Apps Challenge — Galactic Problem Solver, IBM
+  SkillsBuild — Responsive Web Page Development, Back-End Development,
+  Front-End Web Development & Web Development Fundamentals, and Damanhour
+  University — Programming Fundamentals Using Python). Shown as an asymmetric
+  bento — one large certificate sheet beside two stacked sheets, with the
+  remaining four paired below — and each opens full size in an accessible
+  reading view that links to its issuer's verification page when available.
 - **About · Contact** — who is behind the work, and the direct channels to reach them.
 
 ## Projects featured
