@@ -135,16 +135,17 @@ export function CredentialsSection() {
     ro.observe(viewport);
     ro.observe(track);
     return () => ro.disconnect();
-  }, []);
+  }, [isDesktop]);
 
   const { scrollYProgress } = useScroll({
     target: runwayRef,
     offset: ["start start", "end end"],
   });
 
-  const x = useTransform(scrollYProgress, [0, 1], [0, -maxTranslate]);
+  const trackProgress = useTransform(scrollYProgress, [0.08, 0.92], [0, 1]);
+  const x = useTransform(trackProgress, [0, 1], [0, -maxTranslate]);
 
-  useMotionValueEvent(scrollYProgress, "change", (latest) => {
+  useMotionValueEvent(trackProgress, "change", (latest) => {
     if (!stickyActive) return;
     const idx = Math.min(
       certificates.length,
@@ -243,7 +244,7 @@ export function CredentialsSection() {
                     {stickyActive ? (
                       <motion.span
                         className="absolute inset-0 origin-left bg-white"
-                        style={{ scaleX: scrollYProgress }}
+                        style={{ scaleX: trackProgress }}
                       />
                     ) : (
                       <span
@@ -288,8 +289,13 @@ export function CredentialsSection() {
         >
           <motion.div
             ref={trackRef}
-            style={stickyActive ? { x } : undefined}
-            className="flex w-max items-stretch gap-5 px-6 pb-2 md:px-[max(2.5rem,calc((100vw-1440px)/2+2.5rem))]"
+            style={{
+              ...(stickyActive ? { x } : {}),
+              paddingInline: isDesktop
+                ? "max(2.5rem, calc((100vw - 1440px) / 2 + 2.5rem))"
+                : "1.5rem",
+            }}
+            className="flex w-max items-stretch gap-5 pb-2"
           >
             {certificates.map((certificate) => (
               <CertificateCard
