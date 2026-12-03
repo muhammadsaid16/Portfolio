@@ -7,7 +7,6 @@ import { motion, useReducedMotion, useScroll, useTransform } from "motion/react"
 import { useRef } from "react";
 import { ScrambleText } from "@/components/ui/scramble-text";
 import { MagneticButton } from "@/components/ui/magnetic-button";
-import { DUR, EASE, STAGGER } from "@/lib/motion-tokens";
 import { profile } from "@/lib/data/profile";
 import { certificates } from "@/lib/data/certificates";
 
@@ -22,19 +21,6 @@ export function Hero() {
   });
   const markY = useTransform(scrollYProgress, [0, 1], ["0%", "18%"]);
   const markOpacity = useTransform(scrollYProgress, [0, 0.7], [1, 0]);
-
-  const item = {
-    hidden: { opacity: 0, y: reduce ? 0 : 28 },
-    show: (i: number) => ({
-      opacity: 1,
-      y: 0,
-      transition: {
-        duration: DUR.base,
-        ease: EASE.out,
-        delay: 0.15 + i * STAGGER.loose,
-      },
-    }),
-  };
 
   return (
     <section
@@ -63,44 +49,32 @@ export function Hero() {
       </motion.div>
 
       <div className="relative mx-auto w-full max-w-[1440px]">
-        <motion.p
-          variants={item}
-          custom={0}
-          initial="hidden"
-          animate="show"
-          className="label mb-8"
+        <p
+          className="hero-enter label mb-8"
+          style={{ animationDelay: "120ms" }}
         >
           Frontend-first full-stack developer
-        </motion.p>
+        </p>
 
-        <motion.h1
-          variants={item}
-          custom={1}
-          initial="hidden"
-          animate="show"
-          className="font-display text-hero italic leading-[0.95] tracking-[-0.03em] text-text"
+        <h1
+          className="hero-enter font-display text-hero italic leading-[0.95] tracking-[-0.03em] text-text"
+          style={{ animationDelay: "220ms" }}
         >
           <ScrambleText text="Hyro" className="text-white" duration={900} />
-        </motion.h1>
+        </h1>
 
-        <motion.p
-          variants={item}
-          custom={2}
-          initial="hidden"
-          animate="show"
-          className="mt-8 max-w-xl text-lead text-muted"
+        <p
+          className="hero-enter mt-8 max-w-xl text-lead text-muted"
+          style={{ animationDelay: "320ms" }}
         >
           I build polished products, developer tools, and web
           applications — with a bias for interfaces that feel engineered,
           not decorated.
-        </motion.p>
+        </p>
 
-        <motion.div
-          variants={item}
-          custom={3}
-          initial="hidden"
-          animate="show"
-          className="mt-10 flex flex-wrap items-center gap-4"
+        <div
+          className="hero-enter mt-10 flex flex-wrap items-center gap-4"
+          style={{ animationDelay: "420ms" }}
         >
           <MagneticButton href="#work">
             View work
@@ -116,22 +90,19 @@ export function Hero() {
             </svg>
             GitHub
           </MagneticButton>
-        </motion.div>
+        </div>
 
         {/* mono index line: the three stack domains */}
-        <motion.div
-          variants={item}
-          custom={4}
-          initial="hidden"
-          animate="show"
-          className="mt-16 hidden max-w-xl items-center gap-6 font-mono text-xs text-faint md:flex"
+        <div
+          className="hero-enter mt-16 hidden max-w-xl items-center gap-6 font-mono text-xs text-faint md:flex"
+          style={{ animationDelay: "520ms" }}
         >
           <span>4 projects in flight</span>
           <span aria-hidden="true" className="h-px flex-1 bg-[var(--color-line)]" />
           <span>NEXT.JS / REACT / TS</span>
           <span aria-hidden="true" className="h-px w-4 bg-[var(--color-line)]" />
           <span>{certificates.length} CERTIFICATES</span>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

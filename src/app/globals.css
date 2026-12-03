@@ -183,6 +183,34 @@ body {
   background-size: 28px 28px;
 }
 
+/* ── above-the-fold entrance (no SSR opacity:0 trap) ── */
+@keyframes nav-enter {
+  from {
+    opacity: 0;
+    transform: translateY(-16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes hero-enter {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.nav-enter {
+  animation: nav-enter 0.32s var(--ease-out-soft) 0.08s both;
+}
+.hero-enter {
+  animation: hero-enter 0.55s var(--ease-out-soft) both;
+}
+
 /* ── status dot pulse (semantic state) ──────── */
 @keyframes status-pulse {
   0%, 100% { opacity: 1; }

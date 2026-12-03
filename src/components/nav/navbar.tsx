@@ -5,9 +5,8 @@
 
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
-import { usePathname } from "next/navigation"; // suppresses prerender lint
 import Link from "next/link";
-import { DUR, EASE, SPRING, STAGGER } from "@/lib/motion-tokens";
+import { DUR, SPRING, STAGGER } from "@/lib/motion-tokens";
 import { cn } from "@/lib/utils";
 
 const LINKS = [
@@ -62,12 +61,9 @@ export function Navbar() {
 
   return (
     <>
-      <motion.header
-        initial={{ y: -24, opacity: 0 }}
-        animate={{ y: 0, opacity: 1 }}
-        transition={reduce ? { duration: 0 } : { duration: DUR.fast, ease: EASE.out, delay: 0.1 }}
+      <header
         className={cn(
-          "fixed inset-x-0 top-0 z-50",
+          "nav-enter fixed inset-x-0 top-0 z-50",
           "border-b transition-[background,border-color,padding] duration-300",
           scrolled
             ? "border-[var(--color-line)] bg-[#0a0a0bcc] backdrop-blur-md"
@@ -145,7 +141,7 @@ export function Navbar() {
             </span>
           </button>
         </nav>
-      </motion.header>
+      </header>
 
       <AnimatePresence>
         {open && (

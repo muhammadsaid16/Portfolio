@@ -30,4 +30,4 @@ export const STAGGER = {
 } as const;
 
 // viewport config for whileInView triggers
-export const VIEWPORT = { once: true, margin: "-24% 0px" } as const;
+export const VIEWPORT = { once: true, amount: "some", margin: "0px 0px -60px 0px" } as const;
