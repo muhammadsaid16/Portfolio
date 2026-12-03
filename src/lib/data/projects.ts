@@ -1,11 +1,11 @@
-// projects.ts — the three real projects. All under active development.
+// projects.ts — the live projects. All under active development.
 // Descriptions come from the user's own words + live-site-verified facts only.
 
 export type ProjectStatus = "active-development";
 
 export interface Project {
   id: string;
-  index: string;           // 01 / 02 / 03
+  index: string;           // 01 – 05
   name: string;
   tagline: string;         // one line: what it is
   description: string;     // 2–3 lines, honest, WIP-framed
@@ -67,6 +67,18 @@ export const projects: Project[] = [
     liveUrl: "https://qestak.vercel.app/",
     repoUrl: "https://github.com/muhammadsaid16/Qestak",
     screenshot: "/work/qestak.webp",
+    status: "active-development",
+  },
+  {
+    id: "kinetix-studio",
+    index: "05",
+    name: "Kinetix Studio",
+    tagline: "SVG logo motion studio — 20 templates & browser video export",
+    description:
+      "A client-side SVG logo motion studio with 20 procedural templates, geometry analysis, and bilingual EN/AR support. Customize colors, timing and framing, then export video or transparent frames locally in your browser.",
+    stack: ["React", "TypeScript", "Vite", "Tailwind CSS", "Zustand", "WebCodecs"],
+    liveUrl: "https://animation-amber-ten.vercel.app/",
+    screenshot: "/work/kinetix.webp",
     status: "active-development",
   },
 ];

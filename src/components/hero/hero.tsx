@@ -8,6 +8,7 @@ import { useRef } from "react";
 import { ScrambleText } from "@/components/ui/scramble-text";
 import { MagneticButton } from "@/components/ui/magnetic-button";
 import { profile } from "@/lib/data/profile";
+import { projects } from "@/lib/data/projects";
 import { certificates } from "@/lib/data/certificates";
 
 export function Hero() {
@@ -97,7 +98,7 @@ export function Hero() {
           className="hero-enter mt-16 hidden max-w-xl items-center gap-6 font-mono text-xs text-faint md:flex"
           style={{ animationDelay: "520ms" }}
         >
-          <span>4 projects in flight</span>
+          <span>{projects.length} projects in flight</span>
           <span aria-hidden="true" className="h-px flex-1 bg-[var(--color-line)]" />
           <span>NEXT.JS / REACT / TS</span>
           <span aria-hidden="true" className="h-px w-4 bg-[var(--color-line)]" />
