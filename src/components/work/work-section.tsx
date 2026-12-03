@@ -1,6 +1,6 @@
 "use client";
 
-// Work — three real projects as editorial rows, alternating composition.
+// Work — live projects as editorial rows, alternating composition.
 // Each: browser-framed real screenshot, honest WIP status, verified links.
 
 import Image from "next/image";
@@ -9,6 +9,9 @@ import { Reveal } from "@/components/ui/reveal";
 import { SPRING } from "@/lib/motion-tokens";
 import { projects, type Project } from "@/lib/data/projects";
 import { cn } from "@/lib/utils";
+
+const COUNT_WORDS = ["Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten"];
+const productCountLabel = COUNT_WORDS[projects.length] ?? String(projects.length);
 
 function GitHubIcon({ className }: { className?: string }) {
   return (
@@ -187,7 +190,7 @@ export function WorkSection() {
                 id="work-heading"
                 className="font-display mt-4 text-display italic tracking-tight text-white"
               >
-                Six products,
+                {productCountLabel} products,
                 <br />
                 in flight.
               </h2>
