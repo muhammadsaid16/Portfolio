@@ -6,7 +6,7 @@
 import Image from "next/image";
 import { motion, useReducedMotion } from "motion/react";
 import { Reveal } from "@/components/ui/reveal";
-import { SPRING } from "@/lib/motion-tokens";
+import { DUR, EASE } from "@/lib/motion-tokens";
 import { projects, type Project } from "@/lib/data/projects";
 import { cn } from "@/lib/utils";
 
@@ -44,9 +44,9 @@ function BrowserFrame({
   const reduce = useReducedMotion();
   return (
     <motion.div
-      whileHover={reduce ? undefined : { y: -6 }}
-      transition={SPRING.gentle}
-      className="overflow-hidden rounded-[var(--radius-frame)] border border-[var(--color-line)] bg-surface"
+      whileHover={reduce ? undefined : { y: -2 }}
+      transition={{ duration: DUR.micro, ease: EASE.out }}
+      className="overflow-hidden rounded-[var(--radius-frame)] border border-[var(--color-line)] bg-surface transition-colors duration-150 group-hover:border-[var(--color-line-strong)]"
     >
       {/* chrome */}
       <div className="flex items-center gap-3 border-b border-[var(--color-line)] px-4 py-2.5">

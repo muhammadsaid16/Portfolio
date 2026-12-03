@@ -21,10 +21,9 @@ verified credentials, and a way to get in touch.
   Stack Open, NASA Space Apps Challenge — Galactic Problem Solver, IBM
   SkillsBuild — Responsive Web Page Development, Back-End Development,
   Front-End Web Development & Web Development Fundamentals, and Damanhour
-  University — Programming Fundamentals Using Python). Shown as an asymmetric
-  bento — one large certificate sheet beside two stacked sheets, with the
-  remaining four paired below — and each opens full size in an accessible
-  reading view that links to its issuer's verification page when available.
+  University — Programming Fundamentals Using Python). Shown on a single compact
+  horizontal rail that glides left as you scroll through the section, with an
+  accessible full-size reading view and issuer verification links.
 - **About · Contact** — who is behind the work, and the direct channels to reach them.
 
 ## Projects featured

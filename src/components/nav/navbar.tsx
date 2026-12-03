@@ -73,7 +73,7 @@ export function Navbar() {
         <nav
           aria-label="Primary"
           className={cn(
-            "mx-auto flex max-w-[1440px] items-center justify-between px-6 transition-all duration-300 md:px-10",
+            "mx-auto flex max-w-[1440px] items-center justify-between px-6 transition-[height] duration-200 md:px-10",
             scrolled ? "h-14" : "h-[64px]"
         )}
         >
