@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: "%s — Hyro",
   },
   description:
-    "Hyro builds polished products, developer tools, and web applications. Current work: Ruvren, Ledger, Quran Cognitive OS, Qestak, Kinetix Studio.",
+    "Hyro builds polished products, developer tools, and web applications. Current work: Ruvren, Ledger, Quran Cognitive OS, atelier.os, Qestak, Kinetix Studio.",
   keywords: [
     "Hyro",
     "frontend developer",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     siteName: "Hyro",
     title: "Hyro — Frontend-first full-stack developer",
     description:
-      "Polished products, developer tools, and web applications. Current work: Ruvren, Ledger, Quran Cognitive OS, Qestak, Kinetix Studio.",
+      "Polished products, developer tools, and web applications. Current work: Ruvren, Ledger, Quran Cognitive OS, atelier.os, Qestak, Kinetix Studio.",
   },
   robots: { index: true, follow: true },
   icons: {

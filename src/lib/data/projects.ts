@@ -5,7 +5,7 @@ export type ProjectStatus = "active-development";
 
 export interface Project {
   id: string;
-  index: string;           // 01 – 05
+  index: string;           // 01 – 06
   name: string;
   tagline: string;         // one line: what it is
   description: string;     // 2–3 lines, honest, WIP-framed
@@ -57,8 +57,21 @@ export const projects: Project[] = [
     status: "active-development",
   },
   {
-    id: "qestak",
+    id: "atelier-os",
     index: "04",
+    name: "atelier.os",
+    tagline: "Local-first booking & client management workspace",
+    description:
+      "A local-first booking and client management workspace with presets for clinics, gyms, freelancers, and salons. Keeps schedules, client details, and daily operations on-device in your browser with no account or cloud sync required.",
+    stack: ["Next.js", "React", "TypeScript", "Dexie", "Zustand", "Tailwind CSS"],
+    liveUrl: "https://my-app-orpin-mu-89.vercel.app/",
+    repoUrl: "https://github.com/muhammadsaid16/atelier",
+    screenshot: "/work/atelier.webp",
+    status: "active-development",
+  },
+  {
+    id: "qestak",
+    index: "05",
     name: "Qestak",
     tagline: "Installment & payment management",
     description:
@@ -71,7 +84,7 @@ export const projects: Project[] = [
   },
   {
     id: "kinetix-studio",
-    index: "05",
+    index: "06",
     name: "Kinetix Studio",
     tagline: "SVG logo motion studio — 20 templates & browser video export",
     description:

@@ -187,7 +187,7 @@ export function WorkSection() {
                 id="work-heading"
                 className="font-display mt-4 text-display italic tracking-tight text-white"
               >
-                Five products,
+                Six products,
                 <br />
                 in flight.
               </h2>

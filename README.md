@@ -1,7 +1,7 @@
 # Hyro — Portfolio
 
 The personal site of **Hyro**, a frontend-first full-stack developer. A single-page
-monochrome editorial portfolio: five live projects in flight, the stack behind them,
+monochrome editorial portfolio: six live projects in flight, the stack behind them,
 verified credentials, and a way to get in touch.
 
 **Live:** [hyro-six.vercel.app](https://hyro-six.vercel.app) · **GitHub:** [@muhammadsaid16](https://github.com/muhammadsaid16)
@@ -12,7 +12,7 @@ verified credentials, and a way to get in touch.
 
 `hero` · `work` · `stack` · `credentials` · `about` · `contact`
 
-- **Work** — five shipped projects as alternating editorial rows. Each is a
+- **Work** — six shipped projects as alternating editorial rows. Each is a
   browser-framed real screenshot, an honest "in active development" status, and
   verified live/source links.
 - **Stack** — the tools actually used across those projects, grouped Frontend /
@@ -33,8 +33,9 @@ verified credentials, and a way to get in touch.
 | --- | --- | --- |
 | **Ruvren** | A knowledge OS built around subjects, decks and focus sessions. Runs fully offline on-device with IndexedDB and installs as a PWA. | [ruvren.vercel.app](https://ruvren.vercel.app) |
 | **Ledger** | An offline-first life console: routines, money and goals, with a coach that reads the record. | [routinex-one.vercel.app](https://routinex-one.vercel.app) |
-| **Qestak** | A bilingual (Arabic-first) installment and payment management platform for merchants, built offline-first. | [qestak.vercel.app](https://qestak.vercel.app) |
 | **Quran Cognitive OS** | باب الإتقان — a privacy-first, offline-capable platform for Quran memorizers: on-device speech recognition for active recall, FSRS review scheduling, PWA install. | [quran-project.newmosaeed.workers.dev](https://quran-project.newmosaeed.workers.dev/) |
+| **atelier.os** | A local-first booking and client management workspace with presets for clinics, gyms, freelancers, and salons — stored entirely in the browser. | [my-app-orpin-mu-89.vercel.app](https://my-app-orpin-mu-89.vercel.app/) |
+| **Qestak** | A bilingual (Arabic-first) installment and payment management platform for merchants, built offline-first. | [qestak.vercel.app](https://qestak.vercel.app) |
 | **Kinetix Studio** | A client-side SVG logo motion studio with 20 procedural templates, geometry analysis, bilingual EN/AR support, and local browser video export. | [animation-amber-ten.vercel.app](https://animation-amber-ten.vercel.app/) |
 
 ## Tech
