@@ -37,7 +37,14 @@ export const metadata: Metadata = {
   authors: [{ name: "Hyro", url: "https://github.com/muhammadsaid16" }],
   openGraph: {
     type: "website",
+    url: SITE_URL,
     siteName: "Hyro",
+    title: "Hyro — Frontend-first full-stack developer",
+    description:
+      "Polished products, developer tools, and web applications. Current work: Ruvren, Ledger, Quran Cognitive OS, atelier.os, Qestak, Kinetix Studio.",
+  },
+  twitter: {
+    card: "summary_large_image",
     title: "Hyro — Frontend-first full-stack developer",
     description:
       "Polished products, developer tools, and web applications. Current work: Ruvren, Ledger, Quran Cognitive OS, atelier.os, Qestak, Kinetix Studio.",
