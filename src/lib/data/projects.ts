@@ -38,7 +38,7 @@ export const projects: Project[] = [
     description:
       "An offline-first life console: routines, money and goals, with a coach that reads the record. Built as a fast React + Vite app that keeps working without a network.",
     stack: ["React", "Vite"],
-    liveUrl: "https://routinex-one.vercel.app/",
+    liveUrl: "https://ledger-v7.vercel.app/",
     // repo omitted until user provides it
     screenshot: "/work/ledger.webp",
     status: "active-development",

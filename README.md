@@ -31,7 +31,7 @@ verified credentials, and a way to get in touch.
 | Project | What it is | Live |
 | --- | --- | --- |
 | **Ruvren** | A knowledge OS built around subjects, decks and focus sessions. Runs fully offline on-device with IndexedDB and installs as a PWA. | [ruvren.vercel.app](https://ruvren.vercel.app) |
-| **Ledger** | An offline-first life console: routines, money and goals, with a coach that reads the record. | [routinex-one.vercel.app](https://routinex-one.vercel.app) |
+| **Ledger** | An offline-first life console: routines, money and goals, with a coach that reads the record. | [ledger-v7.vercel.app](https://ledger-v7.vercel.app/) |
 | **Quran Cognitive OS** | باب الإتقان — a privacy-first, offline-capable platform for Quran memorizers: on-device speech recognition for active recall, FSRS review scheduling, PWA install. | [quran-project.newmosaeed.workers.dev](https://quran-project.newmosaeed.workers.dev/) |
 | **atelier.os** | A local-first booking and client management workspace with presets for clinics, gyms, freelancers, and salons — stored entirely in the browser. | [my-app-orpin-mu-89.vercel.app](https://my-app-orpin-mu-89.vercel.app/) |
 | **Qestak** | A bilingual (Arabic-first) installment and payment management platform for merchants, built offline-first. | [qestak.vercel.app](https://qestak.vercel.app) |
