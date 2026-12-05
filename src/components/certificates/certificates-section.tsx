@@ -1,7 +1,7 @@
 "use client";
 
 // Credentials — single-row horizontal rail. On desktop with motion enabled,
-// vertical scroll translates the rail smoothly left from 01 to 07 in place;
+// vertical scroll translates the rail smoothly left from first to last in place;
 // on mobile or reduced motion, falls back to a native horizontal snap track.
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";

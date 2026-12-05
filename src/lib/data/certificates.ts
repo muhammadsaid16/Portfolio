@@ -4,7 +4,7 @@
 
 export interface Certificate {
   id: string;
-  index: string;           // 01 – 07
+  index: string;           // 01 – 08
   issuer: string;          // who issued it
   title: string;           // what it certifies
   detail: string;          // course part, credit, programme
@@ -50,8 +50,23 @@ export const certificates: Certificate[] = [
     height: 816,
   },
   {
-    id: "ibm-responsive-web",
+    id: "ibm-web-testing",
     index: "03",
+    issuer: "IBM SkillsBuild",
+    title: "Web Application Testing and Deployment",
+    detail: "Professional excellence badge",
+    issuedOn: "02 Dec 2026",
+    image: "/certificates/ibm-web-testing.webp",
+    imageAlt:
+      "IBM SkillsBuild badge awarded for Web Application Testing and Deployment, issued December 2, 2026.",
+    width: 3300,
+    height: 2550,
+    verifyUrl: "https://www.credly.com/go/Y9Cavh2Q",
+    verifyLabel: "Verify on Credly",
+  },
+  {
+    id: "ibm-responsive-web",
+    index: "04",
     issuer: "IBM SkillsBuild",
     title: "Responsive Web Page Development",
     detail: "Professional excellence badge",
@@ -67,7 +82,7 @@ export const certificates: Certificate[] = [
   },
   {
     id: "ibm-back-end",
-    index: "04",
+    index: "05",
     issuer: "IBM SkillsBuild",
     title: "Back-End Development",
     detail: "Professional excellence badge",
@@ -83,7 +98,7 @@ export const certificates: Certificate[] = [
   },
   {
     id: "ibm-front-end",
-    index: "05",
+    index: "06",
     issuer: "IBM SkillsBuild",
     title: "Front-End Web Development",
     detail: "Professional excellence badge",
@@ -99,7 +114,7 @@ export const certificates: Certificate[] = [
   },
   {
     id: "ibm-skillsbuild",
-    index: "06",
+    index: "07",
     issuer: "IBM SkillsBuild",
     title: "Web Development Fundamentals",
     detail: "Professional excellence badge",
@@ -117,7 +132,7 @@ export const certificates: Certificate[] = [
   },
   {
     id: "damanhour-python",
-    index: "07",
+    index: "08",
     issuer: "Damanhour University",
     title: "Programming Fundamentals Using Python",
     detail: "Course certificate · Python",
